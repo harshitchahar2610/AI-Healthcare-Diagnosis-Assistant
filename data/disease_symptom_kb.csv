@@ -1,0 +1,16 @@
+disease,symptoms,precautions,severity
+Common Cold,"runny nose, sneezing, sore throat, mild cough, congestion","rest, drink fluids, use steam inhalation, take OTC cold medicine if needed",Low
+Influenza (Flu),"fever, chills, body ache, fatigue, dry cough, headache","rest, stay hydrated, take antiviral medicine if prescribed, isolate from others",Medium
+Migraine,"severe headache, nausea, sensitivity to light, sensitivity to sound, throbbing pain","rest in a dark quiet room, stay hydrated, avoid triggers, take prescribed migraine medication",Medium
+Gastroenteritis,"nausea, vomiting, diarrhea, stomach cramps, mild fever","stay hydrated with ORS, eat bland food, avoid dairy and oily food, rest",Medium
+Asthma,"shortness of breath, wheezing, chest tightness, coughing","use prescribed inhaler, avoid triggers like dust and smoke, seek emergency care if severe",High
+Type 2 Diabetes,"increased thirst, frequent urination, fatigue, blurred vision, slow healing wounds","monitor blood sugar, follow diabetic diet, exercise regularly, take prescribed medication",High
+Hypertension,"headache, dizziness, blurred vision, chest pain, shortness of breath","reduce salt intake, exercise, manage stress, take prescribed medication, monitor BP regularly",High
+Urinary Tract Infection,"burning urination, frequent urge to urinate, cloudy urine, pelvic pain, fever","drink plenty of water, take prescribed antibiotics, maintain hygiene",Medium
+Dengue Fever,"high fever, severe headache, joint pain, muscle pain, rash, low platelet count","rest, stay hydrated, avoid aspirin/ibuprofen, monitor platelet count, seek medical care immediately",High
+Pneumonia,"cough with phlegm, fever, chills, difficulty breathing, chest pain","seek immediate medical attention, take prescribed antibiotics, rest, stay hydrated",High
+Allergic Rhinitis,"sneezing, itchy eyes, runny nose, nasal congestion, itchy throat","avoid allergens, use antihistamines, keep windows closed during high pollen days",Low
+Anxiety Disorder,"excessive worry, restlessness, rapid heartbeat, difficulty concentrating, sleep problems","practice relaxation techniques, exercise, seek counseling, avoid caffeine",Medium
+Acid Reflux (GERD),"heartburn, regurgitation, chest discomfort, bloating, sour taste in mouth","avoid spicy/fatty food, eat smaller meals, avoid lying down after eating, take antacids",Low
+Chickenpox,"itchy rash, fluid-filled blisters, fever, fatigue, loss of appetite","isolate from others, avoid scratching, take antihistamines for itching, stay hydrated",Medium
+Conjunctivitis,"red eyes, itchy eyes, watery eyes, discharge, gritty feeling","avoid touching eyes, use prescribed eye drops, maintain hygiene, avoid sharing towels",Low
